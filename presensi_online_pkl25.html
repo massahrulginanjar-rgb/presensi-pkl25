@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presensi Online PKL</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: white;
+      padding: 20px;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 { text-align: center; }
+    label { font-weight: bold; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 16px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Presensi Online PKL<br><small>Bimbingan Sahrul Ginanjar, S.Pd.</small></h2>
+
+    <form action="https://script.google.com/macros/s/AKfycbzVMdgICK7Spy2O0wNHlT-DfTUcLxn5LhMe-8mEH8G809-U7dtD-40NTGBZmMS1qKcP/exec" method="POST" enctype="multipart/form-data">
+      <label>Nama Siswa</label>
+      <select required>
+        <option value="Akhidatul Uzaimah">Akhidatul Uzaimah</option>
+        <option value="Eka Yuni Setyaningsih">Eka Yuni Setyaningsih</option>
+        <option value="Laeli Nurrokhmah">Laeli Nurrokhmah</option>
+        <option value="Nafakhatin Amalah">Nafakhatin Amalah</option>
+        <option value="Difa Ayu Lestari">Difa Ayu Lestari</option>
+        <option value="Ifa Triyani Azizah">Ifa Triyani Azizah</option>
+        <option value="Isnaeni Naswa Ramadhani">Isnaeni Naswa Ramadhani</option>
+        <option value="Maitsa Naafangahul Karimah">Maitsa Naafangahul Karimah</option>
+        <option value="Malinda Dwi Setiani">Malinda Dwi Setiani</option>
+        <option value="Maratul Khasanah">Maratul Khasanah</option>
+        <option value="Muvi Avivah">Muvi Avivah</option>
+        <option value="Nanda Putri Pramudita">Nanda Putri Pramudita</option>
+        <option value="Nofita Sari">Nofita Sari</option>
+        <option value="Nur Khalisah">Nur Khalisah</option>
+        <option value="Nur Rofingatun">Nur Rofingatun</option>
+        <option value="Nurul Hikmah">Nurul Hikmah</option>
+        <option value="Rasti Khanza Intama">Rasti Khanza Intama</option>
+        <option value="Tia Anjani">Tia Anjani</option>
+      </select>
+
+      <label>Kelas</label>
+      <select required>
+        <option value="XII-AK-1">XII-AK-1</option>
+        <option value="XII-AK-2">XII-AK-2</option>
+      </select>
+
+      <label>Tempat PKL</label>
+      <select required>
+        <option value="PT BPR BKK KC Purwokerto Barat">PT BPR BKK KC Purwokerto Barat</option>
+        <option value="PT BPR BKK KC Pekuncen">PT BPR BKK KC Pekuncen</option>
+        <option value="PT BPR BKK KC Rawalo">PT BPR BKK KC Rawalo</option>
+        <option value="PERUMDAM Tirta Satria KC Ajibarang">PERUMDAM Tirta Satria KC Ajibarang</option>
+        <option value="PERUMDAM Tirta Satria KC Wangon (Pelayanan Purwojati)">PERUMDAM Tirta Satria KC Wangon (Pelayanan Purwojati)</option>
+        <option value="PT Varia Usaha Beton">PT Varia Usaha Beton</option>
+        <option value="PT Banyumas Raya Transportasi">PT Banyumas Raya Transportasi</option>
+        <option value="Sentral Yamaha Teguh Putra Mandiri">Sentral Yamaha Teguh Putra Mandiri</option>
+      </select>
+
+      <label>Tanggal</label>
+      <input type="date" required />
+
+      <label>Keterangan Kehadiran</label>
+      <select required>
+        <option value="Hadir">Hadir</option>
+        <option value="Sakit">Sakit</option>
+        <option value="Izin">Izin</option>
+        <option value="Lainnya">Lainnya</option>
+      </select>
+
+      <label>Catatan Kegiatan Hari Ini</label>
+      <textarea rows="4" placeholder="Tulis ringkasan kegiatan"></textarea>
+
+      <label>Upload Foto Kegiatan</label>
+      <input type="file" accept="image/*" required />
+
+      <button type="submit">Kirim Presensi</button>
+    </form>
+  </div>
+</body>
+</html>
